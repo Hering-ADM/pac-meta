@@ -2,29 +2,30 @@
  "nome": "8º Torneio PacDeck",
  "season": 8,
  "sheet": "1P09WEy9uMgmG6GO1Zf9QAHj47kEi3JDCEXaNyyYM01o",
- "atualizado": "2026-12-04T09:01Z",
+ "atualizado": "2026-12-04T18:08Z",
  "etapas_jogadas": [
   1,
   2,
   3,
   4,
   5,
-  6
+  6,
+  7
  ],
  "etapas_total": 7,
- "inscricoes": 1670.0,
+ "inscricoes": 1910.0,
  "classificados": "Classificados Copa Pac",
  "ranking": [
   {
    "pos": 1,
    "jogador": "Vitor Arraes",
-   "pts": 53,
-   "pv": 87.0,
+   "pts": 56,
+   "pv": 72.0,
    "v": 13,
    "vj3": 4,
-   "bye": 0,
+   "bye": 1,
    "premio_pct": 35.0,
-   "premio": 584.5,
+   "premio": 668.5,
    "etapas": [
     [
      1,
@@ -79,92 +80,110 @@
       3,
       3
      ]
-    ]
-   ],
-   "d": 4,
-   "e": 1,
-   "j": 18
-  },
-  {
-   "pos": 2,
-   "jogador": "Ubiratan",
-   "pts": 37,
-   "pv": 47.0,
-   "v": 7,
-   "vj3": 3,
-   "bye": 0,
-   "premio_pct": 20.0,
-   "premio": 334.0,
-   "etapas": [
-    [
-     1,
-     1,
-     [
-      0,
-      0,
-      1
-     ]
     ],
     [
-     2,
-     6,
-     [
-      0,
-      3,
-      3
-     ]
-    ],
-    [
-     3,
-     4,
-     [
-      0,
-      3,
-      1
-     ]
-    ],
-    [
-     4,
      7,
-     [
-      3,
-      1,
-      3
-     ]
-    ],
-    [
-     5,
-     6,
+     0,
      [
       0,
-      3,
-      3
-     ]
-    ],
-    [
-     6,
-     2,
-     [
-      1,
-      1,
-      0
+      0,
+      null
      ]
     ]
    ],
    "d": 6,
-   "e": 5,
-   "j": 18
+   "e": 1,
+   "j": 21
+  },
+  {
+   "pos": 2,
+   "jogador": "Ubiratan",
+   "pts": 39,
+   "pv": 39.0,
+   "v": 7,
+   "vj3": 3,
+   "bye": 0,
+   "premio_pct": 20.0,
+   "premio": 382.0,
+   "etapas": [
+    [
+     1,
+     1,
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     2,
+     6,
+     [
+      0,
+      3,
+      3
+     ]
+    ],
+    [
+     3,
+     4,
+     [
+      0,
+      3,
+      1
+     ]
+    ],
+    [
+     4,
+     7,
+     [
+      3,
+      1,
+      3
+     ]
+    ],
+    [
+     5,
+     6,
+     [
+      0,
+      3,
+      3
+     ]
+    ],
+    [
+     6,
+     2,
+     [
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     7,
+     1,
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   ],
+   "d": 8,
+   "e": 6,
+   "j": 21
   },
   {
    "pos": 3,
    "jogador": "PH Campos",
-   "pts": 29,
-   "pv": 40.0,
-   "v": 6,
-   "vj3": 3,
-   "bye": 0,
+   "pts": 38,
+   "pv": 39.0,
+   "v": 7,
+   "vj3": 4,
+   "bye": 1,
    "premio_pct": 15.0,
-   "premio": 250.5,
+   "premio": 286.5,
    "etapas": [
     [
      1,
@@ -210,22 +229,31 @@
       1,
       3
      ]
+    ],
+    [
+     7,
+     3,
+     [
+      0,
+      null,
+      3
+     ]
     ]
    ],
-   "d": 7,
+   "d": 8,
    "e": 2,
-   "j": 15
+   "j": 18
   },
   {
    "pos": 4,
    "jogador": "eliza shiroma",
-   "pts": 29,
+   "pts": 33,
    "pv": 35.0,
-   "v": 6,
+   "v": 7,
    "vj3": 2,
    "bye": 0,
    "premio_pct": 10.0,
-   "premio": 167.0,
+   "premio": 191.0,
    "etapas": [
     [
      1,
@@ -280,83 +308,31 @@
       1,
       1
      ]
+    ],
+    [
+     7,
+     4,
+     [
+      1,
+      3,
+      0
+     ]
     ]
    ],
-   "d": 8,
-   "e": 3,
-   "j": 17
+   "d": 9,
+   "e": 4,
+   "j": 20
   },
   {
    "pos": 5,
-   "jogador": "guilherme marques",
-   "pts": 28,
-   "pv": 40.0,
-   "v": 6,
-   "vj3": 2,
-   "bye": 0,
-   "premio_pct": 8.0,
-   "premio": 133.6,
-   "etapas": [
-    [
-     2,
-     3,
-     [
-      3,
-      0,
-      0
-     ]
-    ],
-    [
-     3,
-     4,
-     [
-      3,
-      0,
-      1
-     ]
-    ],
-    [
-     4,
-     6,
-     [
-      3,
-      0,
-      3
-     ]
-    ],
-    [
-     5,
-     6,
-     [
-      0,
-      3,
-      3
-     ]
-    ],
-    [
-     6,
-     2,
-     [
-      1,
-      1,
-      0
-     ]
-    ]
-   ],
-   "d": 6,
-   "e": 3,
-   "j": 15
-  },
-  {
-   "pos": 6,
    "jogador": "Caio Pires",
-   "pts": 28,
-   "pv": 39.0,
-   "v": 7,
+   "pts": 31,
+   "pv": 38.0,
+   "v": 8,
    "vj3": 1,
    "bye": 0,
-   "premio_pct": 5.0,
-   "premio": 83.5,
+   "premio_pct": 8.0,
+   "premio": 152.8,
    "etapas": [
     [
      1,
@@ -411,22 +387,101 @@
       1,
       0
      ]
+    ],
+    [
+     7,
+     3,
+     [
+      0,
+      3,
+      0
+     ]
     ]
    ],
-   "d": 8,
+   "d": 10,
    "e": 3,
+   "j": 21
+  },
+  {
+   "pos": 6,
+   "jogador": "guilherme marques",
+   "pts": 31,
+   "pv": 33.0,
+   "v": 6,
+   "vj3": 2,
+   "bye": 0,
+   "premio_pct": 5.0,
+   "premio": 95.5,
+   "etapas": [
+    [
+     2,
+     3,
+     [
+      3,
+      0,
+      0
+     ]
+    ],
+    [
+     3,
+     4,
+     [
+      3,
+      0,
+      1
+     ]
+    ],
+    [
+     4,
+     6,
+     [
+      3,
+      0,
+      3
+     ]
+    ],
+    [
+     5,
+     6,
+     [
+      0,
+      3,
+      3
+     ]
+    ],
+    [
+     6,
+     2,
+     [
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     7,
+     2,
+     [
+      1,
+      0,
+      1
+     ]
+    ]
+   ],
+   "d": 7,
+   "e": 5,
    "j": 18
   },
   {
    "pos": 7,
    "jogador": "Luan Aoki",
-   "pts": 26,
-   "pv": 22.0,
-   "v": 4,
+   "pts": 31,
+   "pv": 24.0,
+   "v": 5,
    "vj3": 2,
    "bye": 0,
    "premio_pct": 4.0,
-   "premio": 66.8,
+   "premio": 76.4,
    "etapas": [
     [
      1,
@@ -481,22 +536,110 @@
       0,
       1
      ]
+    ],
+    [
+     7,
+     4,
+     [
+      3,
+      0,
+      1
+     ]
     ]
    ],
-   "d": 9,
-   "e": 5,
-   "j": 18
+   "d": 10,
+   "e": 6,
+   "j": 21
   },
   {
    "pos": 8,
-   "jogador": "Leozinho",
-   "pts": 24,
-   "pv": 22.0,
-   "v": 4,
+   "jogador": "andre filho",
+   "pts": 30,
+   "pv": 29.0,
+   "v": 6,
    "vj3": 2,
    "bye": 1,
    "premio_pct": 3.0,
-   "premio": 50.1,
+   "premio": 57.3,
+   "etapas": [
+    [
+     1,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     2,
+     3,
+     [
+      0,
+      3,
+      0
+     ]
+    ],
+    [
+     3,
+     1,
+     [
+      0,
+      null,
+      1
+     ]
+    ],
+    [
+     4,
+     4,
+     [
+      3,
+      1,
+      0
+     ]
+    ],
+    [
+     5,
+     3,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     6,
+     3,
+     [
+      0,
+      3,
+      0
+     ]
+    ],
+    [
+     7,
+     6,
+     [
+      0,
+      3,
+      3
+     ]
+    ]
+   ],
+   "d": 12,
+   "e": 2,
+   "j": 21
+  },
+  {
+   "pos": 9,
+   "jogador": "Leozinho",
+   "pts": 27,
+   "pv": 24.0,
+   "v": 5,
+   "vj3": 2,
+   "bye": 1,
+   "premio_pct": null,
+   "premio": null,
    "etapas": [
     [
      1,
@@ -551,17 +694,26 @@
       0,
       1
      ]
+    ],
+    [
+     7,
+     3,
+     [
+      3,
+      0,
+      0
+     ]
     ]
    ],
-   "d": 11,
+   "d": 13,
    "e": 2,
-   "j": 18
+   "j": 21
   },
   {
-   "pos": 9,
+   "pos": 10,
    "jogador": "Yago Leles",
-   "pts": 22,
-   "pv": 27.0,
+   "pts": 25,
+   "pv": 22.0,
    "v": 4,
    "vj3": 2,
    "bye": 0,
@@ -621,20 +773,29 @@
       3,
       0
      ]
+    ],
+    [
+     7,
+     2,
+     [
+      1,
+      0,
+      1
+     ]
     ]
    ],
-   "d": 12,
-   "e": 2,
-   "j": 18
+   "d": 13,
+   "e": 4,
+   "j": 21
   },
   {
-   "pos": 10,
-   "jogador": "andre filho",
-   "pts": 21,
-   "pv": 22.0,
-   "v": 4,
-   "vj3": 1,
-   "bye": 1,
+   "pos": 11,
+   "jogador": "Angelo Zannin",
+   "pts": 23,
+   "pv": 29.0,
+   "v": 6,
+   "vj3": 0,
+   "bye": 0,
    "premio_pct": null,
    "premio": null,
    "etapas": [
@@ -649,28 +810,107 @@
     ],
     [
      2,
-     3,
+     1,
      [
+      1,
       0,
-      3,
       0
      ]
     ],
     [
      3,
+     6,
+     [
+      3,
+      3,
+      0
+     ]
+    ],
+    [
+     4,
+     3,
+     [
+      3,
+      0,
+      0
+     ]
+    ],
+    [
+     5,
+     3,
+     [
+      3,
+      0,
+      0
+     ]
+    ],
+    [
+     6,
+     3,
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     7,
+     6,
+     [
+      3,
+      3,
+      0
+     ]
+    ]
+   ],
+   "d": 11,
+   "e": 4,
+   "j": 21
+  },
+  {
+   "pos": 12,
+   "jogador": "gustavo oliveira",
+   "pts": 21,
+   "pv": 10.0,
+   "v": 2,
+   "vj3": 1,
+   "bye": 2,
+   "premio_pct": null,
+   "premio": null,
+   "etapas": [
+    [
      1,
+     0,
      [
       0,
-      null,
-      1
+      0,
+      0
+     ]
+    ],
+    [
+     2,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     3,
+     0,
+     [
+      0,
+      0,
+      null
      ]
     ],
     [
      4,
      4,
      [
-      3,
       1,
+      3,
       0
      ]
     ],
@@ -685,20 +925,29 @@
     ],
     [
      6,
-     3,
+     2,
      [
       0,
-      3,
-      0
+      1,
+      1
+     ]
+    ],
+    [
+     7,
+     1,
+     [
+      0,
+      null,
+      1
      ]
     ]
    ],
-   "d": 11,
-   "e": 2,
-   "j": 18
+   "d": 13,
+   "e": 4,
+   "j": 21
   },
   {
-   "pos": 11,
+   "pos": 13,
    "jogador": "Rodrigo Garcia",
    "pts": 18,
    "pv": 24.0,
@@ -768,7 +1017,235 @@
    "j": 17
   },
   {
-   "pos": 12,
+   "pos": 14,
+   "jogador": "Alexandre Romansine",
+   "pts": 18,
+   "pv": 14.0,
+   "v": 3,
+   "vj3": 1,
+   "bye": 0,
+   "premio_pct": null,
+   "premio": null,
+   "etapas": [
+    [
+     1,
+     4,
+     [
+      1,
+      0,
+      3
+     ]
+    ],
+    [
+     2,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     3,
+     3,
+     [
+      3,
+      0,
+      0
+     ]
+    ],
+    [
+     4,
+     1,
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     5,
+     3,
+     [
+      3,
+      0,
+      0
+     ]
+    ],
+    [
+     6,
+     1,
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     7,
+     2,
+     [
+      0,
+      1,
+      1
+     ]
+    ]
+   ],
+   "d": 13,
+   "e": 5,
+   "j": 21
+  },
+  {
+   "pos": 15,
+   "jogador": "Thiago Alves",
+   "pts": 18,
+   "pv": 11.0,
+   "v": 2,
+   "vj3": 1,
+   "bye": 0,
+   "premio_pct": null,
+   "premio": null,
+   "etapas": [
+    [
+     1,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     2,
+     4,
+     [
+      0,
+      1,
+      3
+     ]
+    ],
+    [
+     3,
+     1,
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     4,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     5,
+     5,
+     [
+      1,
+      3,
+      1
+     ]
+    ],
+    [
+     7,
+     2,
+     [
+      0,
+      1,
+      1
+     ]
+    ]
+   ],
+   "d": 10,
+   "e": 6,
+   "j": 18
+  },
+  {
+   "pos": 16,
+   "jogador": "Hideo Fujino",
+   "pts": 18,
+   "pv": 10.0,
+   "v": 2,
+   "vj3": 1,
+   "bye": 1,
+   "premio_pct": null,
+   "premio": null,
+   "etapas": [
+    [
+     1,
+     3,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     2,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     3,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     4,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     5,
+     5,
+     [
+      3,
+      1,
+      1
+     ]
+    ],
+    [
+     6,
+     2,
+     [
+      0,
+      1,
+      1
+     ]
+    ],
+    [
+     7,
+     0,
+     [
+      0,
+      0,
+      null
+     ]
+    ]
+   ],
+   "d": 14,
+   "e": 4,
+   "j": 21
+  },
+  {
+   "pos": 17,
    "jogador": "Douglas Capelossi",
    "pts": 17,
    "pv": 50.0,
@@ -820,18 +1297,45 @@
    "j": 8
   },
   {
-   "pos": 13,
-   "jogador": "Angelo Zannin",
+   "pos": 18,
+   "jogador": "Crackinho",
    "pts": 17,
-   "pv": 22.0,
-   "v": 4,
-   "vj3": 0,
+   "pv": 17.0,
+   "v": 3,
+   "vj3": 1,
    "bye": 0,
    "premio_pct": null,
    "premio": null,
    "etapas": [
     [
      1,
+     3,
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     2,
+     4,
+     [
+      3,
+      1,
+      0
+     ]
+    ],
+    [
+     3,
+     3,
+     [
+      3,
+      0,
+      0
+     ]
+    ],
+    [
+     4,
      0,
      [
       0,
@@ -840,57 +1344,109 @@
      ]
     ],
     [
+     6,
      2,
+     [
+      0,
+      1,
+      1
+     ]
+    ],
+    [
+     7,
      1,
      [
       1,
       0,
       0
      ]
-    ],
+    ]
+   ],
+   "d": 11,
+   "e": 4,
+   "j": 18
+  },
+  {
+   "pos": 19,
+   "jogador": "Hugo Riou",
+   "pts": 17,
+   "pv": 14.0,
+   "v": 3,
+   "vj3": 0,
+   "bye": 0,
+   "premio_pct": null,
+   "premio": null,
+   "etapas": [
     [
+     1,
      3,
-     6,
      [
-      3,
+      0,
       3,
       0
      ]
     ],
     [
-     4,
-     3,
+     2,
+     1,
      [
-      3,
       0,
+      0,
+      1
+     ]
+    ],
+    [
+     3,
+     5,
+     [
+      1,
+      3,
+      1
+     ]
+    ],
+    [
+     4,
+     4,
+     [
+      1,
+      3,
       0
      ]
     ],
     [
      5,
-     3,
+     0,
      [
-      3,
+      0,
       0,
       0
      ]
     ],
     [
      6,
-     3,
+     1,
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     7,
+     1,
      [
       1,
-      1,
-      1
+      0,
+      0
      ]
     ]
    ],
-   "d": 10,
-   "e": 4,
-   "j": 18
+   "d": 12,
+   "e": 6,
+   "j": 21
   },
   {
-   "pos": 14,
+   "pos": 20,
    "jogador": "João Hering",
    "pts": 16,
    "pv": 33.0,
@@ -942,208 +1498,7 @@
    "j": 12
   },
   {
-   "pos": 15,
-   "jogador": "Crackinho",
-   "pts": 16,
-   "pv": 20.0,
-   "v": 3,
-   "vj3": 1,
-   "bye": 0,
-   "premio_pct": null,
-   "premio": null,
-   "etapas": [
-    [
-     1,
-     3,
-     [
-      0,
-      0,
-      3
-     ]
-    ],
-    [
-     2,
-     4,
-     [
-      3,
-      1,
-      0
-     ]
-    ],
-    [
-     3,
-     3,
-     [
-      3,
-      0,
-      0
-     ]
-    ],
-    [
-     4,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     6,
-     2,
-     [
-      0,
-      1,
-      1
-     ]
-    ]
-   ],
-   "d": 9,
-   "e": 3,
-   "j": 15
-  },
-  {
-   "pos": 16,
-   "jogador": "Hugo Riou",
-   "pts": 16,
-   "pv": 17.0,
-   "v": 3,
-   "vj3": 0,
-   "bye": 0,
-   "premio_pct": null,
-   "premio": null,
-   "etapas": [
-    [
-     1,
-     3,
-     [
-      0,
-      3,
-      0
-     ]
-    ],
-    [
-     2,
-     1,
-     [
-      0,
-      0,
-      1
-     ]
-    ],
-    [
-     3,
-     5,
-     [
-      1,
-      3,
-      1
-     ]
-    ],
-    [
-     4,
-     4,
-     [
-      1,
-      3,
-      0
-     ]
-    ],
-    [
-     5,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     6,
-     1,
-     [
-      0,
-      1,
-      0
-     ]
-    ]
-   ],
-   "d": 10,
-   "e": 5,
-   "j": 18
-  },
-  {
-   "pos": 17,
-   "jogador": "gustavo oliveira",
-   "pts": 16,
-   "pv": 11.0,
-   "v": 2,
-   "vj3": 1,
-   "bye": 1,
-   "premio_pct": null,
-   "premio": null,
-   "etapas": [
-    [
-     1,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     2,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     3,
-     0,
-     [
-      0,
-      0,
-      null
-     ]
-    ],
-    [
-     4,
-     4,
-     [
-      1,
-      3,
-      0
-     ]
-    ],
-    [
-     5,
-     3,
-     [
-      0,
-      0,
-      3
-     ]
-    ],
-    [
-     6,
-     2,
-     [
-      0,
-      1,
-      1
-     ]
-    ]
-   ],
-   "d": 12,
-   "e": 3,
-   "j": 18
-  },
-  {
-   "pos": 18,
+   "pos": 21,
    "jogador": "Andre Barbarini",
    "pts": 15,
    "pv": 25.0,
@@ -1195,211 +1550,10 @@
    "j": 12
   },
   {
-   "pos": 19,
-   "jogador": "Alexandre Romansine",
-   "pts": 15,
-   "pv": 17.0,
-   "v": 3,
-   "vj3": 1,
-   "bye": 0,
-   "premio_pct": null,
-   "premio": null,
-   "etapas": [
-    [
-     1,
-     4,
-     [
-      1,
-      0,
-      3
-     ]
-    ],
-    [
-     2,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     3,
-     3,
-     [
-      3,
-      0,
-      0
-     ]
-    ],
-    [
-     4,
-     1,
-     [
-      0,
-      1,
-      0
-     ]
-    ],
-    [
-     5,
-     3,
-     [
-      3,
-      0,
-      0
-     ]
-    ],
-    [
-     6,
-     1,
-     [
-      0,
-      1,
-      0
-     ]
-    ]
-   ],
-   "d": 12,
-   "e": 3,
-   "j": 18
-  },
-  {
-   "pos": 20,
-   "jogador": "Thiago Alves",
-   "pts": 15,
-   "pv": 13.0,
-   "v": 2,
-   "vj3": 1,
-   "bye": 0,
-   "premio_pct": null,
-   "premio": null,
-   "etapas": [
-    [
-     1,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     2,
-     4,
-     [
-      0,
-      1,
-      3
-     ]
-    ],
-    [
-     3,
-     1,
-     [
-      0,
-      0,
-      1
-     ]
-    ],
-    [
-     4,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     5,
-     5,
-     [
-      1,
-      3,
-      1
-     ]
-    ]
-   ],
-   "d": 9,
-   "e": 4,
-   "j": 15
-  },
-  {
-   "pos": 21,
-   "jogador": "Hideo Fujino",
-   "pts": 15,
-   "pv": 11.0,
-   "v": 2,
-   "vj3": 1,
-   "bye": 0,
-   "premio_pct": null,
-   "premio": null,
-   "etapas": [
-    [
-     1,
-     3,
-     [
-      0,
-      0,
-      3
-     ]
-    ],
-    [
-     2,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     3,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     4,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     5,
-     5,
-     [
-      3,
-      1,
-      1
-     ]
-    ],
-    [
-     6,
-     2,
-     [
-      0,
-      1,
-      1
-     ]
-    ]
-   ],
-   "d": 12,
-   "e": 4,
-   "j": 18
-  },
-  {
    "pos": 22,
    "jogador": "Iruatan Pimenta",
    "pts": 14,
-   "pv": 13.0,
+   "pv": 11.0,
    "v": 2,
    "vj3": 2,
    "bye": 0,
@@ -1450,17 +1604,26 @@
       0,
       0
      ]
+    ],
+    [
+     7,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
     ]
    ],
-   "d": 11,
+   "d": 14,
    "e": 2,
-   "j": 15
+   "j": 18
   },
   {
    "pos": 23,
    "jogador": "Vagner",
    "pts": 14,
-   "pv": 13.0,
+   "pv": 11.0,
    "v": 2,
    "vj3": 1,
    "bye": 0,
@@ -1528,6 +1691,76 @@
   },
   {
    "pos": 24,
+   "jogador": "Brunno Carvalho",
+   "pts": 13,
+   "pv": 11.0,
+   "v": 2,
+   "vj3": 0,
+   "bye": 0,
+   "premio_pct": null,
+   "premio": null,
+   "etapas": [
+    [
+     1,
+     1,
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     2,
+     1,
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     3,
+     4,
+     [
+      0,
+      3,
+      1
+     ]
+    ],
+    [
+     4,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     5,
+     3,
+     [
+      0,
+      3,
+      0
+     ]
+    ],
+    [
+     7,
+     1,
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   ],
+   "d": 12,
+   "e": 4,
+   "j": 18
+  },
+  {
+   "pos": 25,
    "jogador": "Taian Aoki",
    "pts": 13,
    "pv": 7.0,
@@ -1585,67 +1818,6 @@
    ],
    "d": 5,
    "e": 9,
-   "j": 15
-  },
-  {
-   "pos": 25,
-   "jogador": "Brunno Carvalho",
-   "pts": 12,
-   "pv": 13.0,
-   "v": 2,
-   "vj3": 0,
-   "bye": 0,
-   "premio_pct": null,
-   "premio": null,
-   "etapas": [
-    [
-     1,
-     1,
-     [
-      0,
-      0,
-      1
-     ]
-    ],
-    [
-     2,
-     1,
-     [
-      0,
-      0,
-      1
-     ]
-    ],
-    [
-     3,
-     4,
-     [
-      0,
-      3,
-      1
-     ]
-    ],
-    [
-     4,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     5,
-     3,
-     [
-      0,
-      3,
-      0
-     ]
-    ]
-   ],
-   "d": 10,
-   "e": 3,
    "j": 15
   },
   {
@@ -1720,61 +1892,9 @@
   },
   {
    "pos": 27,
-   "jogador": "cristiano matos",
-   "pts": 11,
-   "pv": 27.0,
-   "v": 3,
-   "vj3": 0,
-   "bye": 0,
-   "premio_pct": null,
-   "premio": null,
-   "etapas": [
-    [
-     1,
-     3,
-     [
-      3,
-      0,
-      0
-     ]
-    ],
-    [
-     2,
-     3,
-     [
-      0,
-      3,
-      0
-     ]
-    ],
-    [
-     3,
-     1,
-     [
-      1,
-      0,
-      null
-     ]
-    ],
-    [
-     4,
-     4,
-     [
-      3,
-      1,
-      0
-     ]
-    ]
-   ],
-   "d": 6,
-   "e": 2,
-   "j": 11
-  },
-  {
-   "pos": 28,
    "jogador": "matheus honda",
-   "pts": 10,
-   "pv": 6.0,
+   "pts": 12,
+   "pv": 5.0,
    "v": 1,
    "vj3": 0,
    "bye": 0,
@@ -1834,17 +1954,130 @@
       0,
       1
      ]
+    ],
+    [
+     7,
+     2,
+     [
+      1,
+      1,
+      0
+     ]
     ]
    ],
-   "d": 13,
-   "e": 4,
-   "j": 18
+   "d": 14,
+   "e": 6,
+   "j": 21
+  },
+  {
+   "pos": 28,
+   "jogador": "cristiano matos",
+   "pts": 11,
+   "pv": 27.0,
+   "v": 3,
+   "vj3": 0,
+   "bye": 0,
+   "premio_pct": null,
+   "premio": null,
+   "etapas": [
+    [
+     1,
+     3,
+     [
+      3,
+      0,
+      0
+     ]
+    ],
+    [
+     2,
+     3,
+     [
+      0,
+      3,
+      0
+     ]
+    ],
+    [
+     3,
+     1,
+     [
+      1,
+      0,
+      null
+     ]
+    ],
+    [
+     4,
+     4,
+     [
+      3,
+      1,
+      0
+     ]
+    ]
+   ],
+   "d": 6,
+   "e": 2,
+   "j": 11
   },
   {
    "pos": 29,
+   "jogador": "Jorge Tanaka",
+   "pts": 10,
+   "pv": 17.0,
+   "v": 2,
+   "vj3": 0,
+   "bye": 0,
+   "premio_pct": null,
+   "premio": null,
+   "etapas": [
+    [
+     1,
+     3,
+     [
+      0,
+      3,
+      0
+     ]
+    ],
+    [
+     2,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     4,
+     3,
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     7,
+     3,
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   ],
+   "d": 7,
+   "e": 3,
+   "j": 12
+  },
+  {
+   "pos": 30,
    "jogador": "vitor lopes",
    "pts": 8,
-   "pv": 7.0,
+   "pv": 6.0,
    "v": 1,
    "vj3": 0,
    "bye": 1,
@@ -1902,10 +2135,10 @@
    "j": 14
   },
   {
-   "pos": 30,
-   "jogador": "Jorge Tanaka",
-   "pts": 7,
-   "pv": 11.0,
+   "pos": 31,
+   "jogador": "Yan Barros",
+   "pts": 8,
+   "pv": 6.0,
    "v": 1,
    "vj3": 0,
    "bye": 0,
@@ -1914,15 +2147,6 @@
    "etapas": [
     [
      1,
-     3,
-     [
-      0,
-      3,
-      0
-     ]
-    ],
-    [
-     2,
      0,
      [
       0,
@@ -1931,21 +2155,48 @@
      ]
     ],
     [
+     2,
      4,
+     [
+      3,
+      1,
+      0
+     ]
+    ],
+    [
      3,
+     1,
      [
       1,
+      0,
+      0
+     ]
+    ],
+    [
+     4,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     7,
+     2,
+     [
+      0,
       1,
       1
      ]
     ]
    ],
-   "d": 5,
-   "e": 3,
-   "j": 9
+   "d": 10,
+   "e": 4,
+   "j": 15
   },
   {
-   "pos": 31,
+   "pos": 32,
    "jogador": "Bruno Ribeiro",
    "pts": 6,
    "pv": 17.0,
@@ -1979,7 +2230,7 @@
    "j": 6
   },
   {
-   "pos": 32,
+   "pos": 33,
    "jogador": "Felipe Galdino",
    "pts": 6,
    "pv": 17.0,
@@ -2031,7 +2282,7 @@
    "j": 12
   },
   {
-   "pos": 33,
+   "pos": 34,
    "jogador": "Alex Beluga",
    "pts": 6,
    "pv": 11.0,
@@ -2074,7 +2325,59 @@
    "j": 9
   },
   {
-   "pos": 34,
+   "pos": 35,
+   "jogador": "João Pedro",
+   "pts": 6,
+   "pv": 8.0,
+   "v": 1,
+   "vj3": 0,
+   "bye": 0,
+   "premio_pct": null,
+   "premio": null,
+   "etapas": [
+    [
+     2,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     5,
+     1,
+     [
+      1,
+      0,
+      0
+     ]
+    ],
+    [
+     6,
+     3,
+     [
+      3,
+      0,
+      0
+     ]
+    ],
+    [
+     7,
+     1,
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   ],
+   "d": 9,
+   "e": 2,
+   "j": 12
+  },
+  {
+   "pos": 36,
    "jogador": "Luiz miguel",
    "pts": 5,
    "pv": 33.0,
@@ -2099,7 +2402,7 @@
    "j": 3
   },
   {
-   "pos": 35,
+   "pos": 37,
    "jogador": "Rodrigo Biffi",
    "pts": 5,
    "pv": 17.0,
@@ -2133,59 +2436,68 @@
    "j": 6
   },
   {
-   "pos": 36,
-   "jogador": "Yan Barros",
+   "pos": 38,
+   "jogador": "Matheus Denoni",
    "pts": 5,
-   "pv": 7.0,
-   "v": 1,
+   "pv": 0.0,
+   "v": 0,
    "vj3": 0,
    "bye": 0,
    "premio_pct": null,
    "premio": null,
    "etapas": [
     [
-     1,
+     2,
      0,
      [
       0,
       0,
-      0
-     ]
-    ],
-    [
-     2,
-     4,
-     [
-      3,
-      1,
       0
      ]
     ],
     [
      3,
-     1,
-     [
-      1,
-      0,
-      0
-     ]
-    ],
-    [
-     4,
      0,
      [
       0,
       0,
       0
      ]
+    ],
+    [
+     4,
+     1,
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     5,
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     7,
+     3,
+     [
+      1,
+      1,
+      1
+     ]
     ]
    ],
-   "d": 9,
-   "e": 2,
-   "j": 12
+   "d": 11,
+   "e": 4,
+   "j": 15
   },
   {
-   "pos": 37,
+   "pos": 39,
    "jogador": "Joao Zamboni",
    "pts": 4,
    "pv": 33.0,
@@ -2210,50 +2522,7 @@
    "j": 3
   },
   {
-   "pos": 38,
-   "jogador": "João Pedro",
-   "pts": 4,
-   "pv": 11.0,
-   "v": 1,
-   "vj3": 0,
-   "bye": 0,
-   "premio_pct": null,
-   "premio": null,
-   "etapas": [
-    [
-     2,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     5,
-     1,
-     [
-      1,
-      0,
-      0
-     ]
-    ],
-    [
-     6,
-     3,
-     [
-      3,
-      0,
-      0
-     ]
-    ]
-   ],
-   "d": 7,
-   "e": 1,
-   "j": 9
-  },
-  {
-   "pos": 39,
+   "pos": 40,
    "jogador": "Gabriel Oliveira Paes",
    "pts": 3,
    "pv": 17.0,
@@ -2287,7 +2556,7 @@
    "j": 6
   },
   {
-   "pos": 40,
+   "pos": 41,
    "jogador": "Danilo Marcondes",
    "pts": 3,
    "pv": 0.0,
@@ -2348,7 +2617,32 @@
    "j": 15
   },
   {
-   "pos": 41,
+   "pos": 42,
+   "jogador": "Ramon Gubeissi Dias dos Santos",
+   "pts": 3,
+   "pv": 0.0,
+   "v": 0,
+   "vj3": 0,
+   "bye": 0,
+   "premio_pct": null,
+   "premio": null,
+   "etapas": [
+    [
+     7,
+     2,
+     [
+      null,
+      1,
+      1
+     ]
+    ]
+   ],
+   "d": 0,
+   "e": 2,
+   "j": 2
+  },
+  {
+   "pos": 43,
    "jogador": "Francisco barros",
    "pts": 2,
    "pv": 0.0,
@@ -2373,7 +2667,7 @@
    "j": 3
   },
   {
-   "pos": 42,
+   "pos": 44,
    "jogador": "Kaique Rodrigues",
    "pts": 2,
    "pv": 0.0,
@@ -2398,61 +2692,9 @@
    "j": 3
   },
   {
-   "pos": 43,
-   "jogador": "Matheus Denoni",
-   "pts": 1,
-   "pv": 0.0,
-   "v": 0,
-   "vj3": 0,
-   "bye": 0,
-   "premio_pct": null,
-   "premio": null,
-   "etapas": [
-    [
-     2,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     3,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    [
-     4,
-     1,
-     [
-      0,
-      1,
-      0
-     ]
-    ],
-    [
-     5,
-     0,
-     [
-      0,
-      0,
-      0
-     ]
-    ]
-   ],
-   "d": 11,
-   "e": 1,
-   "j": 12
-  },
-  {
-   "pos": 44,
+   "pos": 45,
    "jogador": "Paulo pascoal",
-   "pts": 1,
+   "pts": 2,
    "pv": 0.0,
    "v": 0,
    "vj3": 0,
@@ -2477,103 +2719,112 @@
       0,
       0
      ]
+    ],
+    [
+     7,
+     1,
+     [
+      null,
+      1,
+      0
+     ]
     ]
    ],
-   "d": 4,
-   "e": 1,
-   "j": 5
+   "d": 5,
+   "e": 2,
+   "j": 7
   }
  ],
  "elo": [
   {
    "pos": 1,
    "jogador": "Vitor Arraes",
-   "rating": 1677.0,
-   "dif": 29.5,
+   "rating": 1652.0,
+   "dif": -25.0,
    "mov": 0
   },
   {
    "pos": 2,
-   "jogador": "guilherme marques",
-   "rating": 1608.0,
-   "dif": -16.2,
-   "mov": 0
+   "jogador": "Angelo Zannin",
+   "rating": 1630.6,
+   "dif": 25.5,
+   "mov": 1
   },
   {
    "pos": 3,
-   "jogador": "Angelo Zannin",
-   "rating": 1605.0,
-   "dif": -5.8,
-   "mov": 0
+   "jogador": "Caio Pires",
+   "rating": 1595.0,
+   "dif": 6.5,
+   "mov": 3
   },
   {
    "pos": 4,
-   "jogador": "PH Campos",
-   "rating": 1602.6,
-   "dif": 4.6,
-   "mov": 0
+   "jogador": "guilherme marques",
+   "rating": 1593.2,
+   "dif": -14.8,
+   "mov": -2
   },
   {
    "pos": 5,
-   "jogador": "Ubiratan",
-   "rating": 1590.0,
-   "dif": -7.4,
-   "mov": 0
+   "jogador": "PH Campos",
+   "rating": 1592.0,
+   "dif": -10.7,
+   "mov": -1
   },
   {
    "pos": 6,
-   "jogador": "Caio Pires",
-   "rating": 1588.5,
-   "dif": 2.0,
-   "mov": 0
-  },
-  {
-   "pos": 7,
    "jogador": "cristiano matos",
    "rating": 1578.5,
    "dif": 0.0,
-   "mov": 0
+   "mov": 1
   },
   {
-   "pos": 8,
+   "pos": 7,
    "jogador": "Douglas Capelossi",
    "rating": 1562.4,
    "dif": 0.0,
-   "mov": 0
+   "mov": 1
+  },
+  {
+   "pos": 8,
+   "jogador": "Ubiratan",
+   "rating": 1561.0,
+   "dif": -29.0,
+   "mov": -3
   },
   {
    "pos": 9,
    "jogador": "João Hering",
    "rating": 1555.9,
-   "dif": 0.6,
+   "dif": 0.0,
    "mov": 0
   },
   {
    "pos": 10,
-   "jogador": "Taian Aoki",
-   "rating": 1550.0,
-   "dif": 0.6,
+   "jogador": "eliza shiroma",
+   "rating": 1553.8,
+   "dif": 14.7,
    "mov": 1
   },
   {
    "pos": 11,
-   "jogador": "eliza shiroma",
-   "rating": 1539.1,
-   "dif": -14.2,
+   "jogador": "Taian Aoki",
+   "rating": 1550.0,
+   "dif": 0.0,
    "mov": -1
   },
   {
    "pos": 12,
-   "jogador": "Fabricio",
-   "rating": 1535.1,
-   "dif": 0.0,
+   "jogador": "andre filho",
+   "rating": 1543.1,
+   "dif": 9.3,
    "mov": 1
   },
   {
    "pos": 13,
-   "jogador": "andre filho",
-   "rating": 1533.8,
-   "dif": -3.2,
+   "jogador": "Fabricio",
+   "rating": 1535.1,
+   "dif": 0.0,
    "mov": -1
   },
   {
@@ -2585,492 +2836,492 @@
   },
   {
    "pos": 15,
-   "jogador": "Hugo Oliveira",
-   "rating": 1521.2,
-   "dif": 0.0,
-   "mov": 0
+   "jogador": "Leozinho",
+   "rating": 1528.4,
+   "dif": 11.3,
+   "mov": 2
   },
   {
    "pos": 16,
-   "jogador": "Victor Kanetinho",
-   "rating": 1519.0,
+   "jogador": "Hugo Oliveira",
+   "rating": 1521.2,
    "dif": 0.0,
-   "mov": 0
+   "mov": -1
   },
   {
    "pos": 17,
-   "jogador": "Leozinho",
-   "rating": 1517.2,
-   "dif": 13.0,
-   "mov": 13
+   "jogador": "Jorge Tanaka",
+   "rating": 1519.2,
+   "dif": 14.7,
+   "mov": 14
   },
   {
    "pos": 18,
+   "jogador": "Victor Kanetinho",
+   "rating": 1519.0,
+   "dif": 0.0,
+   "mov": -2
+  },
+  {
+   "pos": 19,
    "jogador": "Ruki Macedo",
    "rating": 1517.1,
    "dif": 0.0,
    "mov": -1
   },
   {
-   "pos": 19,
-   "jogador": "Thelso",
-   "rating": 1515.3,
-   "dif": 0.0,
-   "mov": -1
-  },
-  {
    "pos": 20,
-   "jogador": "Yago Leles",
-   "rating": 1510.4,
-   "dif": 8.6,
-   "mov": 14
+   "jogador": "Luan Aoki",
+   "rating": 1516.9,
+   "dif": 11.6,
+   "mov": 7
   },
   {
    "pos": 21,
-   "jogador": "Andre Barbarini",
-   "rating": 1508.9,
-   "dif": -4.6,
+   "jogador": "Thelso",
+   "rating": 1515.3,
+   "dif": 0.0,
    "mov": -2
   },
   {
    "pos": 22,
+   "jogador": "Andre Barbarini",
+   "rating": 1508.9,
+   "dif": 0.0,
+   "mov": -1
+  },
+  {
+   "pos": 23,
    "jogador": "Trupisco",
    "rating": 1508.7,
    "dif": 0.0,
    "mov": -1
   },
   {
-   "pos": 23,
+   "pos": 24,
    "jogador": "Karl Lieb",
    "rating": 1508.4,
    "dif": 0.0,
    "mov": -1
   },
   {
-   "pos": 24,
+   "pos": 25,
    "jogador": "Joao Zamboni",
    "rating": 1507.5,
    "dif": 0.0,
    "mov": -1
   },
   {
-   "pos": 25,
+   "pos": 26,
    "jogador": "Victor Albuquerque",
    "rating": 1506.3,
    "dif": 0.0,
-   "mov": 0
-  },
-  {
-   "pos": 26,
-   "jogador": "Arane",
-   "rating": 1506.1,
-   "dif": 0.0,
-   "mov": 0
+   "mov": -1
   },
   {
    "pos": 27,
-   "jogador": "Luan Aoki",
-   "rating": 1505.3,
-   "dif": -1.6,
-   "mov": -3
+   "jogador": "Arane",
+   "rating": 1506.1,
+   "dif": 0.0,
+   "mov": -1
   },
   {
    "pos": 28,
+   "jogador": "Yago Leles",
+   "rating": 1505.0,
+   "dif": -5.5,
+   "mov": -8
+  },
+  {
+   "pos": 29,
    "jogador": "Lucas Santos APAE",
    "rating": 1504.8,
    "dif": 0.0,
    "mov": -1
   },
   {
-   "pos": 29,
+   "pos": 30,
    "jogador": "AceSanka APAE",
    "rating": 1504.7,
    "dif": 0.0,
    "mov": -1
   },
   {
-   "pos": 30,
+   "pos": 31,
    "jogador": "Rafael",
    "rating": 1504.7,
-   "dif": 4.7,
-   "mov": 7
-  },
-  {
-   "pos": 31,
-   "jogador": "Jorge Tanaka",
-   "rating": 1504.5,
    "dif": 0.0,
-   "mov": -2
+   "mov": -1
   },
   {
    "pos": 32,
    "jogador": "Phill Fonseca",
    "rating": 1503.5,
    "dif": 0.0,
-   "mov": -1
+   "mov": 0
   },
   {
    "pos": 33,
-   "jogador": "Thiago Alves",
-   "rating": 1502.1,
-   "dif": 0.0,
-   "mov": -1
-  },
-  {
-   "pos": 34,
    "jogador": "Thiago Miguel",
    "rating": 1501.8,
    "dif": 0.0,
-   "mov": -1
+   "mov": 1
   },
   {
-   "pos": 35,
+   "pos": 34,
    "jogador": "Leandro Carvalho Cechinel",
    "rating": 1500.1,
    "dif": 0.0,
    "mov": 1
   },
   {
-   "pos": 36,
+   "pos": 35,
    "jogador": "Gabriel Oliveira Paes",
    "rating": 1497.2,
    "dif": 0.0,
-   "mov": 2
+   "mov": 1
   },
   {
-   "pos": 37,
+   "pos": 36,
    "jogador": "Felipe Galdino",
    "rating": 1496.9,
    "dif": 0.0,
-   "mov": 2
+   "mov": 1
   },
   {
-   "pos": 38,
+   "pos": 37,
    "jogador": "Pedro Khalil",
    "rating": 1495.4,
    "dif": 0.0,
-   "mov": 2
+   "mov": 1
+  },
+  {
+   "pos": 38,
+   "jogador": "Thiago Alves",
+   "rating": 1494.8,
+   "dif": -7.2,
+   "mov": -5
   },
   {
    "pos": 39,
    "jogador": "Lucas da Cunha",
    "rating": 1493.8,
    "dif": 0.0,
-   "mov": 2
+   "mov": 0
   },
   {
    "pos": 40,
    "jogador": "Camila",
    "rating": 1493.6,
    "dif": 0.0,
-   "mov": 2
+   "mov": 0
   },
   {
    "pos": 41,
    "jogador": "Yuji Nakada",
    "rating": 1493.5,
    "dif": 0.0,
-   "mov": 2
+   "mov": 0
   },
   {
    "pos": 42,
-   "jogador": "Hugo Riou",
-   "rating": 1493.3,
-   "dif": -7.7,
-   "mov": -7
-  },
-  {
-   "pos": 43,
    "jogador": "Guilherme Horoi",
    "rating": 1493.1,
    "dif": 0.0,
    "mov": 1
   },
   {
-   "pos": 44,
+   "pos": 43,
    "jogador": "Cesar Simões",
    "rating": 1491.9,
    "dif": 0.0,
-   "mov": 2
+   "mov": 1
   },
   {
-   "pos": 45,
+   "pos": 44,
    "jogador": "Douglas Caneshiro",
    "rating": 1491.6,
    "dif": 0.0,
-   "mov": 2
+   "mov": 1
   },
   {
-   "pos": 46,
+   "pos": 45,
    "jogador": "Guilherme Faria",
    "rating": 1489.5,
    "dif": 0.0,
-   "mov": 2
+   "mov": 1
   },
   {
-   "pos": 47,
+   "pos": 46,
    "jogador": "Rodrigo Biffi",
    "rating": 1489.4,
    "dif": 0.0,
-   "mov": 2
+   "mov": 1
   },
   {
-   "pos": 48,
+   "pos": 47,
    "jogador": "Dennis Nick",
    "rating": 1488.1,
    "dif": 0.0,
-   "mov": 2
+   "mov": 1
   },
   {
-   "pos": 49,
+   "pos": 48,
    "jogador": "Pedro Shinji",
    "rating": 1487.9,
    "dif": 0.0,
-   "mov": 2
+   "mov": 1
   },
   {
-   "pos": 50,
+   "pos": 49,
    "jogador": "Lucas Praça",
    "rating": 1487.8,
    "dif": 0.0,
-   "mov": 2
+   "mov": 1
   },
   {
-   "pos": 51,
+   "pos": 50,
    "jogador": "Breno",
    "rating": 1487.5,
    "dif": 0.0,
-   "mov": 2
+   "mov": 1
+  },
+  {
+   "pos": 51,
+   "jogador": "Hugo Riou",
+   "rating": 1487.3,
+   "dif": -6.1,
+   "mov": -9
   },
   {
    "pos": 52,
    "jogador": "Luiz miguel",
    "rating": 1487.1,
    "dif": 0.0,
-   "mov": 2
+   "mov": 0
   },
   {
    "pos": 53,
    "jogador": "Bruno Ribeiro",
    "rating": 1487.1,
    "dif": 0.0,
-   "mov": 2
+   "mov": 0
   },
   {
    "pos": 54,
    "jogador": "Victor Isique",
    "rating": 1486.6,
    "dif": 0.0,
-   "mov": 2
+   "mov": 0
   },
   {
    "pos": 55,
-   "jogador": "Iruatan Pimenta",
-   "rating": 1485.2,
-   "dif": -7.9,
-   "mov": -10
-  },
-  {
-   "pos": 56,
-   "jogador": "Yan Barros",
-   "rating": 1485.0,
-   "dif": 0.0,
-   "mov": 1
-  },
-  {
-   "pos": 57,
    "jogador": "Pedro Bedoni",
    "rating": 1484.2,
    "dif": 0.0,
-   "mov": 1
+   "mov": 2
+  },
+  {
+   "pos": 56,
+   "jogador": "Sablom",
+   "rating": 1484.1,
+   "dif": 0.0,
+   "mov": 2
+  },
+  {
+   "pos": 57,
+   "jogador": "Yan Barros",
+   "rating": 1483.9,
+   "dif": -1.1,
+   "mov": -1
   },
   {
    "pos": 58,
-   "jogador": "Sablom",
-   "rating": 1484.1,
+   "jogador": "Rodrigo Garcia",
+   "rating": 1483.5,
    "dif": 0.0,
    "mov": 1
   },
   {
    "pos": 59,
-   "jogador": "Rodrigo Garcia",
-   "rating": 1483.5,
-   "dif": -28.3,
-   "mov": -39
+   "jogador": "Rafael Kawakubo",
+   "rating": 1482.9,
+   "dif": 0.0,
+   "mov": 1
   },
   {
    "pos": 60,
-   "jogador": "Rafael Kawakubo",
+   "jogador": "Vagner",
    "rating": 1482.9,
-   "dif": -1.1,
-   "mov": 0
+   "dif": 0.0,
+   "mov": 1
   },
   {
    "pos": 61,
-   "jogador": "Vagner",
-   "rating": 1482.9,
-   "dif": 22.6,
-   "mov": 12
-  },
-  {
-   "pos": 62,
    "jogador": "Meimei",
    "rating": 1482.7,
    "dif": 0.0,
-   "mov": -1
+   "mov": 1
   },
   {
-   "pos": 63,
+   "pos": 62,
    "jogador": "Gabriel Datovo",
    "rating": 1482.2,
    "dif": 0.0,
-   "mov": -1
+   "mov": 1
   },
   {
-   "pos": 64,
+   "pos": 63,
    "jogador": "Alex Sandro da Mota Silva",
    "rating": 1481.1,
    "dif": 0.0,
-   "mov": -1
+   "mov": 1
   },
   {
-   "pos": 65,
+   "pos": 64,
    "jogador": "BLUE",
    "rating": 1481.0,
    "dif": 0.0,
-   "mov": -1
+   "mov": 1
+  },
+  {
+   "pos": 65,
+   "jogador": "Iruatan Pimenta",
+   "rating": 1478.1,
+   "dif": -7.1,
+   "mov": -10
   },
   {
    "pos": 66,
    "jogador": "Brunno Carvalho",
-   "rating": 1480.0,
-   "dif": 0.0,
-   "mov": -1
+   "rating": 1477.6,
+   "dif": -2.5,
+   "mov": 0
   },
   {
    "pos": 67,
-   "jogador": "Hideo Fujino",
-   "rating": 1479.0,
-   "dif": 3.7,
-   "mov": -1
+   "jogador": "gustavo oliveira",
+   "rating": 1475.5,
+   "dif": -1.3,
+   "mov": 1
   },
   {
    "pos": 68,
-   "jogador": "gustavo oliveira",
-   "rating": 1476.8,
-   "dif": 13.0,
+   "jogador": "Kaike Rodrigues",
+   "rating": 1475.0,
+   "dif": 0.0,
    "mov": 2
   },
   {
    "pos": 69,
    "jogador": "Alexandre Romansine",
-   "rating": 1476.6,
-   "dif": 3.9,
-   "mov": -1
+   "rating": 1473.3,
+   "dif": -3.2,
+   "mov": 0
   },
   {
    "pos": 70,
-   "jogador": "Kaike Rodrigues",
-   "rating": 1475.0,
-   "dif": 0.0,
+   "jogador": "Hideo Fujino",
+   "rating": 1470.4,
+   "dif": -8.6,
    "mov": -3
   },
   {
    "pos": 71,
    "jogador": "Crackinho",
-   "rating": 1464.5,
-   "dif": 3.8,
-   "mov": 1
+   "rating": 1464.1,
+   "dif": -0.5,
+   "mov": 0
   },
   {
    "pos": 72,
    "jogador": "Bruno Cezar",
    "rating": 1461.2,
    "dif": 0.0,
-   "mov": -1
+   "mov": 0
   },
   {
    "pos": 73,
    "jogador": "Francisco barros",
    "rating": 1458.6,
    "dif": 0.0,
-   "mov": 2
+   "mov": 0
   },
   {
    "pos": 74,
    "jogador": "Danilo Marcondes",
    "rating": 1458.2,
-   "dif": -12.0,
-   "mov": -5
+   "dif": 0.0,
+   "mov": 0
   },
   {
    "pos": 75,
    "jogador": "Rafael Laet",
    "rating": 1457.8,
    "dif": 0.0,
-   "mov": 1
-  },
-  {
-   "pos": 76,
-   "jogador": "João Pedro",
-   "rating": 1449.9,
-   "dif": 17.1,
-   "mov": 7
-  },
-  {
-   "pos": 77,
-   "jogador": "matheus honda",
-   "rating": 1449.2,
-   "dif": -9.7,
-   "mov": -3
-  },
-  {
-   "pos": 78,
-   "jogador": "Lucas matos",
-   "rating": 1447.1,
-   "dif": 0.0,
    "mov": 0
   },
   {
+   "pos": 76,
+   "jogador": "matheus honda",
+   "rating": 1457.7,
+   "dif": 8.5,
+   "mov": 1
+  },
+  {
+   "pos": 77,
+   "jogador": "João Pedro",
+   "rating": 1448.1,
+   "dif": -1.8,
+   "mov": -1
+  },
+  {
+   "pos": 78,
+   "jogador": "Matheus Denoni",
+   "rating": 1447.6,
+   "dif": 12.0,
+   "mov": 5
+  },
+  {
    "pos": 79,
-   "jogador": "vitor lopes",
-   "rating": 1446.2,
-   "dif": -8.3,
-   "mov": -2
+   "jogador": "Lucas matos",
+   "rating": 1447.1,
+   "dif": 0.0,
+   "mov": -1
   },
   {
    "pos": 80,
-   "jogador": "Paulo pascoal",
-   "rating": 1442.3,
+   "jogador": "vitor lopes",
+   "rating": 1446.2,
    "dif": 0.0,
    "mov": -1
   },
   {
    "pos": 81,
+   "jogador": "Paulo pascoal",
+   "rating": 1444.2,
+   "dif": 1.9,
+   "mov": -1
+  },
+  {
+   "pos": 82,
    "jogador": "Aline Pontes",
    "rating": 1439.4,
    "dif": 0.0,
    "mov": -1
   },
   {
-   "pos": 82,
+   "pos": 83,
    "jogador": "Pedro Blanco",
    "rating": 1437.1,
    "dif": 0.0,
    "mov": -1
   },
   {
-   "pos": 83,
-   "jogador": "Matheus Denoni",
-   "rating": 1435.5,
-   "dif": 0.0,
-   "mov": -1
-  },
-  {
    "pos": 84,
    "jogador": "Ramon Gubeissi Dias dos Santos",
-   "rating": 1425.0,
-   "dif": 0.0,
+   "rating": 1433.2,
+   "dif": 8.2,
    "mov": 0
   }
  ],
